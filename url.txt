@@ -1,1 +1,1 @@
-https://short-finds-profiles-liberal.trycloudflare.com
+https://api.trycloudflare.com
