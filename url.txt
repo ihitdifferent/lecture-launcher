@@ -1,1 +1,1 @@
-https://alaska-versions-few-sweet.trycloudflare.com
+https://api.trycloudflare.com
