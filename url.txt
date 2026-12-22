@@ -1,1 +1,1 @@
-https://portal-abilities-beads-reduction.trycloudflare.com
+https://api.trycloudflare.com
