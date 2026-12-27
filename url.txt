@@ -1,1 +1,1 @@
-https://disclaimers-compliant-expo-authorities.trycloudflare.com
+https://api.trycloudflare.com
