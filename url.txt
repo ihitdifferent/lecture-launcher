@@ -1,1 +1,1 @@
-https://bachelor-borough-accepted-advised.trycloudflare.com
+https://api.trycloudflare.com
