@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://acre-disc-minimize-ken.trycloudflare.com
